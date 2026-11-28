@@ -60,3 +60,17 @@ Thanks to **Biotechie** for the Dialogue Colors compatibility patch: `06.36 Ease
 | `RC06 Sola V5 Lite - Regex Pack - Lumi (Manual Folders).json` | 1,165,893 | `c395d875b2166f5174db05961aac963b0a1215a767e780072fe90b1bbd3528b2` |
 | `RC06 Sola V5 Lite - Regex Pack - ST.json` | 998,596 | `e55f2aeac2654d8396d2171d7c3f13dbdce982c50bfe24bd6d3aaf795a141aa2` |
 | `RC06 Sola V5 Lite - Regex Pack - Tavo.zip` | 443,192 | `d44640393cce4e0ebca80fd2b2847e072473a0895836e95247b36c8e9414efe5` |
+
+## Performance test builds (Nov 2026)
+
+Optional SillyTavern test packs built from the current **released** ST packs (Full sha256 `7e650ebd…`, Lite `ba1d2a22…`), not the older RC06 ST files above. Pick one tier, remove that tier's old scripts, then import one test pack.
+
+- **TEST1 Perf** — one display rule moved: `06.36 Easel: Strip Dialogue-Color Tags` (the Dialogue Colors compatibility rule credited below) now runs right after the cards open, before the voice rules turn every quote into a `<font><span>` pair; it no longer rescans each rendered pair backward through the message. The rule stays enabled and its pattern is untouched — only its position in the list changed. Output is byte-identical across the full fixture suite (45/45 documents, both tiers). Long, dialogue-heavy replies render and stream faster — roughly 3-7x on HUD messages and up to ~1000x on long prose on Safari/JavaScriptCore.
+- **TEST2 Anim Gates** — adds the standard old-message animation gate (`.mes:not(.last_mes)`) to the Heart Engine cards and the Board card shell, the same gate the Monitor, scene headers and Marginalia cards already carry. The newest message keeps every animation; older Heart/Board cards stop replaying theirs.
+
+| file | bytes | sha256 |
+|---|---|---|
+| `RC06 TEST1 Perf - Sola V5 Full - Regex Pack - ST.json` | 1,134,024 | `fa08c43525c7470c4b66f3f110bf3cbe4ea53da260b7efd677c0734825eb5a3a` |
+| `RC06 TEST1 Perf - Sola V5 Lite - Regex Pack - ST.json` | 999,228 | `98a56fb4df509e9943db3430e67f8e7313c455e7c15ce67f1470bd4bf886e2de` |
+| `RC06 TEST2 Anim Gates - Sola V5 Full - Regex Pack - ST.json` | 1,134,693 | `6630f8e3dd4b8f32f06416193eab3ca6beb9f0cdb9902c8f2cc6a87caa47ede7` |
+| `RC06 TEST2 Anim Gates - Sola V5 Lite - Regex Pack - ST.json` | 999,897 | `4f09518b20141d90540e6f807fc29ffbd6f853646d20369e2248b000c7084ba6` |
