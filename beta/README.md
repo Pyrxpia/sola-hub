@@ -63,14 +63,12 @@ Thanks to **Biotechie** for the Dialogue Colors compatibility patch: `06.36 Ease
 
 ## Performance test builds (Nov 2026)
 
-Optional SillyTavern test packs built from the current **released** ST packs (Full sha256 `7e650ebd…`, Lite `ba1d2a22…`), not the older RC06 ST files above. Pick one tier, remove that tier's old scripts, then import one test pack.
+Optional SillyTavern test packs built from the current **released** ST packs (Full sha256 `7e650ebd…`, Lite `ba1d2a22…`), not the older RC06 ST files above. Pick one tier, remove that tier's old scripts, then import the test pack. An earlier split (TEST1 Perf / TEST2 Anim Gates) was folded into these two files; the originals remain reachable from history (`git show 6517652:beta/<name>`).
 
-- **TEST1 Perf** — one display rule moved: `06.36 Easel: Strip Dialogue-Color Tags` (the Dialogue Colors compatibility rule credited below) now runs right after the cards open, before the voice rules turn every quote into a `<font><span>` pair; it no longer rescans each rendered pair backward through the message. The rule stays enabled and its pattern is untouched — only its position in the list changed. Output is byte-identical across the full fixture suite (45/45 documents, both tiers). Long, dialogue-heavy replies render and stream faster — roughly 3-7x on HUD messages and up to ~1000x on long prose on Safari/JavaScriptCore.
-- **TEST2 Anim Gates** — adds the standard old-message animation gate (`.mes:not(.last_mes)`) to the Heart Engine cards and the Board card shell, the same gate the Monitor, scene headers and Marginalia cards already carry. The newest message keeps every animation; older Heart/Board cards stop replaying theirs.
+- **Perf+Gates** — two changes. `06.36 Easel: Strip Dialogue-Color Tags` (the Dialogue Colors compatibility rule credited below) now runs right after the cards open, before the voice rules turn every quote into a `<font><span>` pair, so it stops rescanning each rendered pair backward through the message; the rule stays enabled with its pattern untouched. And the standard old-message animation gate (`.mes:not(.last_mes)`) is added to the Heart Engine cards and the Board card shell, matching the gate the Monitor, scene headers and Marginalia cards already carry. Rendered chat is unchanged: output is byte-identical across the full fixture suite (45/45 documents, both tiers), and the newest message keeps every animation.
+- Long, dialogue-heavy replies render and stream faster — roughly 3-7x on HUD messages and up to ~1000x on long prose on Safari/JavaScriptCore.
 
 | file | bytes | sha256 |
 |---|---|---|
-| `RC06 TEST1 Perf - Sola V5 Full - Regex Pack - ST.json` | 1,134,024 | `fa08c43525c7470c4b66f3f110bf3cbe4ea53da260b7efd677c0734825eb5a3a` |
-| `RC06 TEST1 Perf - Sola V5 Lite - Regex Pack - ST.json` | 999,228 | `98a56fb4df509e9943db3430e67f8e7313c455e7c15ce67f1470bd4bf886e2de` |
-| `RC06 TEST2 Anim Gates - Sola V5 Full - Regex Pack - ST.json` | 1,134,693 | `6630f8e3dd4b8f32f06416193eab3ca6beb9f0cdb9902c8f2cc6a87caa47ede7` |
-| `RC06 TEST2 Anim Gates - Sola V5 Lite - Regex Pack - ST.json` | 999,897 | `4f09518b20141d90540e6f807fc29ffbd6f853646d20369e2248b000c7084ba6` |
+| `RC06 TEST Perf+Gates - Sola V5 Full - Regex Pack - ST.json` | 1,134,693 | `4f59ac4fb1508009e1f112da0613724098ca2dc08270c879bb800cf390a89188` |
+| `RC06 TEST Perf+Gates - Sola V5 Lite - Regex Pack - ST.json` | 999,897 | `90884348b3965e8e23d8681c8eb3f580d4feaf235c8873296e59f8d6a4222379` |

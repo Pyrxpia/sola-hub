@@ -3980,6 +3980,24 @@
     "description": ""
   },
   {
+    "id": "af2bbe912ec0eb83e3e1b2046756fd8c",
+    "scriptName": "06.36 Easel: Strip Dialogue-Color Tags",
+    "findRegex": "/<font\\b[^<>]*>\\s*(<span\\b[^>]*>(?:(?!<\\/span>)[\\s\\S]){0,1500}?<\\/span>)\\s*<\\/font>(?<=<details\\b(?=[^<>]*\\bclass=\"[^\"]*\\bsola-card-easel\\b)[^<>]*>(?:(?!<\\/details\\s*>)[\\s\\S]){0,120000})/gi",
+    "replaceString": "$1",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "runOnEdit": true,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "minDepth": null,
+    "maxDepth": null,
+    "substituteRegex": 0,
+    "description": "Dialogue Colors compatibility: inside Sola's Easel, unwraps the <font> Dialogue Colors puts around a field or chip span ($1 keeps the span), so the Easel chips and field regexes match plain text and the card keeps its own styling. Only fires where Sola's own classes follow within 2500 chars, so prose colors, headers and stored messages are untouched. Display only."
+  },
+  {
     "id": "7f8e17ad020838a1a121912fceac963b",
     "scriptName": "01.08 HUD: Digest",
     "findRegex": "/T[=:]?([0-4])([\\u2191\\u2193])?[ \\t]{1,6}F[=:]?([0-4])([\\u2191\\u2193])?[ \\t]{1,6}D[=:]?([0-4])([\\u2191\\u2193])?[ \\t]{1,6}Y[=:]?([0-4])([\\u2191\\u2193])?/gi",
@@ -8244,24 +8262,6 @@
     "maxDepth": null,
     "substituteRegex": 0,
     "description": ""
-  },
-  {
-    "id": "af2bbe912ec0eb83e3e1b2046756fd8c",
-    "scriptName": "06.36 Easel: Strip Dialogue-Color Tags",
-    "findRegex": "/<font\\b[^<>]*>\\s*(<span\\b[^>]*>(?:(?!<\\/span>)[\\s\\S]){0,1500}?<\\/span>)\\s*<\\/font>(?<=<details\\b(?=[^<>]*\\bclass=\"[^\"]*\\bsola-card-easel\\b)[^<>]*>(?:(?!<\\/details\\s*>)[\\s\\S]){0,120000})/gi",
-    "replaceString": "$1",
-    "trimStrings": [],
-    "placement": [
-      2
-    ],
-    "disabled": false,
-    "runOnEdit": true,
-    "markdownOnly": true,
-    "promptOnly": false,
-    "minDepth": null,
-    "maxDepth": null,
-    "substituteRegex": 0,
-    "description": "Dialogue Colors compatibility: inside Sola's Easel, unwraps the <font> Dialogue Colors puts around a field or chip span ($1 keeps the span), so the Easel chips and field regexes match plain text and the card keeps its own styling. Only fires where Sola's own classes follow within 2500 chars, so prose colors, headers and stored messages are untouched. Display only."
   },
   {
     "id": "0bd34f0369a5126bef8a27d1a33ef923",
