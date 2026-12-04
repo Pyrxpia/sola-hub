@@ -23,7 +23,7 @@
   "scenario_format": "{{scenario}}",
   "personality_format": "{{personality}}",
   "stream_openai": true,
-  "name": "☀️ 🧡 V5.1 Sola V5 Flame Tavo 🧡 ☀️",
+  "name": "☀️ 🧡 Sola V5.1 Flame Tavo 🧡 ☀️",
   "prompts": [
     {
       "identifier": "01a0e4d9-d86c-7000-895f-e7f0182f7eb6",

@@ -19,9 +19,9 @@ Choose your app, then pick a **Complete** bundle or a **standalone preset + one 
 
 | App | Standalone preset | Preset with regex included |
 |---|---|---|
-| Lumiverse | [Standalone preset](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20Lumi%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) | [Complete](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20Lumi%20-%20Complete%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Complete Lite](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20Lumi%20-%20Complete%20Lite%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
-| SillyTavern | [Standalone preset](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20ST%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) | [Complete](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20ST%20-%20Complete%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Complete Lite](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20ST%20-%20Complete%20Lite%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
-| Tavo | [Standalone preset](./presets/V5.1%20Sola%20V5%20Flame%20Tavo.json) | Use a ZIP pack below |
+| Lumiverse | [Standalone preset](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5.1%20Flame%20Lumi%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) | [Complete](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5.1%20Flame%20Lumi%20-%20Complete%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Complete Lite](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5.1%20Flame%20Lumi%20-%20Complete%20Lite%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
+| SillyTavern | [Standalone preset](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5.1%20Flame%20ST%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) | [Complete](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5.1%20Flame%20ST%20-%20Complete%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Complete Lite](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5.1%20Flame%20ST%20-%20Complete%20Lite%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
+| Tavo | [Standalone preset](./presets/Sola%20V5.1%20Flame%20Tavo.json) | Use a ZIP pack below |
 
 ### V5.1 regex packs
 
@@ -29,10 +29,10 @@ Use one tier at a time. Remove your old Sola regex rules before installing the n
 
 | App | Full | Lite |
 |---|---|---|
-| Lumiverse (manual folders) | [Full](./regex/V5.1%20Sola%20V5%20Full%20-%20Regex%20Pack%20-%20Lumi%20%28Manual%20Folders%29.json) | [Lite](./regex/V5.1%20Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20Lumi%20%28Manual%20Folders%29.json) |
-| SillyTavern | [Full](./regex/V5.1%20Sola%20V5%20Full%20-%20Regex%20Pack%20-%20ST.json) | [Lite](./regex/V5.1%20Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20ST.json) |
-| Tavo (ZIP) | [Full](./regex/V5.1%20Sola%20V5%20Full%20-%20Regex%20Pack%20-%20Tavo.zip) | [Lite](./regex/V5.1%20Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20Tavo.zip) |
-| Marinara Engine (regex only) | [Full](./regex/marinara/V5.1%20Sola%20V5%20Full%20-%20Regex%20Pack%20-%20Marinara.json) | [Lite](./regex/marinara/V5.1%20Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20Marinara.json) |
+| Lumiverse (manual folders) | [Full](./regex/Sola%20V5.1%20Full%20-%20Regex%20Pack%20-%20Lumi%20%28Manual%20Folders%29.json) | [Lite](./regex/Sola%20V5.1%20Lite%20-%20Regex%20Pack%20-%20Lumi%20%28Manual%20Folders%29.json) |
+| SillyTavern | [Full](./regex/Sola%20V5.1%20Full%20-%20Regex%20Pack%20-%20ST.json) | [Lite](./regex/Sola%20V5.1%20Lite%20-%20Regex%20Pack%20-%20ST.json) |
+| Tavo (ZIP) | [Full](./regex/Sola%20V5.1%20Full%20-%20Regex%20Pack%20-%20Tavo.zip) | [Lite](./regex/Sola%20V5.1%20Lite%20-%20Regex%20Pack%20-%20Tavo.zip) |
+| Marinara Engine (regex only) | [Full](./regex/marinara/Sola%20V5.1%20Full%20-%20Regex%20Pack%20-%20Marinara.json) | [Lite](./regex/marinara/Sola%20V5.1%20Lite%20-%20Regex%20Pack%20-%20Marinara.json) |
 
 In Marinara, use **Presets → Regex → Import**. Import the whole file and keep numbered parts such as `[M1]` and `[M2]` together.
 
