@@ -4,57 +4,78 @@
 
 Sola helps you build scenes with characters who have their own wants, voices, and boundaries. You bring the seeds; she brings the world, the people, and the details that help them grow.
 
-[Visit the Sola hub](https://Pyrxpia.github.io/sola-hub/) · [Downloads](#downloads) · [Getting started](#getting-started) · [What's new](#whats-new-v4-to-v5)
-
----
+[Visit the Sola website](https://Pyrxpia.github.io/sola-hub/) · [Downloads](#downloads) · [Getting started](#getting-started) · [Flame V5.1 changes](#whats-new-in-v51) · [Kindling V3.1 changes](#whats-new-in-kindling-v31) · [Browse the repository](#browse-the-repository)
 
 ## Find your spark
 
-### 🔥 Flame V5
-
-The full Sola experience: a modular preset with adjustable point of view, agency, prose, worldbuilding, presentation, trackers, Sola’s Board, the Easel, and story review. Choose a standard preset and add a companion regex pack, or choose **Complete** to get a pack attached (Full or Lite, for Lumiverse and SillyTavern).
-
-Flame V5 has eight minds: **Riot, Golden, Gremlin, Velvet, Mystic, Scholar, Kitsune, and Doomer**. Riot is picked when you import. In Lumiverse, choose another in the **Sola’s Mind** pick; in SillyTavern and Tavo, turn on one mind prompt.
-
-### 🧡 Kindling V3
-
-A smaller, scene-focused Sola with one special voice: **Golden**. Kindling V3 is brought up to date with Flame V5’s writing, includes its own regex scripts, and offers optional Feeling Engine and Sola’s Easel prompts.
+- **Flame V5.1** is the full Sola preset: tune point of view, agency, prose, trackers, Sola’s Board, and the Easel. Nine minds bring their own voices: Riot, Golden, Gremlin, Velvet, Mystic, Scholar, Kitsune, Doomer, and Femboy. Riot is selected on import.
+- **Kindling V3.1** is smaller and scene-focused. It has Golden’s voice, its own regex scripts, and optional Feeling Engine and Easel prompts.
 
 ## Downloads
 
-Choose the file for your app: **Lumi** for Lumiverse, **ST** for SillyTavern, or **Tavo** for Tavo.
+### Flame V5.1
+
+Choose your app, then pick a **Complete** bundle or a **standalone preset + one matching regex pack**. Full has richer card styling; Lite uses a simpler look. On SillyTavern, allow the embedded regex when importing a Complete bundle. Tavo uses a standalone preset and a ZIP pack; there is no Tavo Complete.
+
+| App | Standalone preset | Preset with regex included |
+|---|---|---|
+| Lumiverse | [Standalone preset](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20Lumi%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) | [Complete](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20Lumi%20-%20Complete%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Complete Lite](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20Lumi%20-%20Complete%20Lite%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
+| SillyTavern | [Standalone preset](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20ST%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) | [Complete](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20ST%20-%20Complete%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Complete Lite](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20V5.1%20Sola%20V5%20Flame%20ST%20-%20Complete%20Lite%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
+| Tavo | [Standalone preset](./presets/V5.1%20Sola%20V5%20Flame%20Tavo.json) | Use a ZIP pack below |
+
+### V5.1 regex packs
+
+Use one tier at a time. Remove your old Sola regex rules before installing the new pack. If you use a Complete preset, don’t import the same scripts separately.
+
+| App | Full | Lite |
+|---|---|---|
+| Lumiverse (manual folders) | [Full](./regex/V5.1%20Sola%20V5%20Full%20-%20Regex%20Pack%20-%20Lumi%20%28Manual%20Folders%29.json) | [Lite](./regex/V5.1%20Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20Lumi%20%28Manual%20Folders%29.json) |
+| SillyTavern | [Full](./regex/V5.1%20Sola%20V5%20Full%20-%20Regex%20Pack%20-%20ST.json) | [Lite](./regex/V5.1%20Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20ST.json) |
+| Tavo (ZIP) | [Full](./regex/V5.1%20Sola%20V5%20Full%20-%20Regex%20Pack%20-%20Tavo.zip) | [Lite](./regex/V5.1%20Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20Tavo.zip) |
+| Marinara Engine (regex only) | [Full](./regex/marinara/V5.1%20Sola%20V5%20Full%20-%20Regex%20Pack%20-%20Marinara.json) | [Lite](./regex/marinara/V5.1%20Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20Marinara.json) |
+
+In Marinara, use **Presets → Regex → Import**. Import the whole file and keep numbered parts such as `[M1]` and `[M2]` together.
+
+### Kindling V3.1
 
 | Preset | Download |
 |---|---|
-| 🔥 Flame V5 | [Lumi](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5%20Flame%20Lumi%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [ST](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5%20Flame%20ST%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Tavo](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5%20Flame%20Tavo%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
-| 🔥 Flame V5 Complete | [Lumi](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5%20Flame%20Lumi%20-%20Complete%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [ST](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5%20Flame%20ST%20-%20Complete%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
-| 🔥 Flame V5 Complete Lite | [Lumi](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5%20Flame%20Lumi%20-%20Complete%20Lite%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [ST](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20V5%20Flame%20ST%20-%20Complete%20Lite%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
-| 🧡 Kindling V3 | [Lumi](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20Kindling%20V3%20Lumi%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [ST](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20Kindling%20V3%20ST%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Tavo](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20Kindling%20V3%20Tavo%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
+| 🧡 Kindling V3.1 | [Lumi](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20Kindling%20V3.1%20Lumi%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [ST](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20Kindling%20V3.1%20ST%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) · [Tavo](./presets/%E2%98%80%EF%B8%8F%20%F0%9F%A7%A1%20Sola%20Kindling%20V3.1%20Tavo%20%F0%9F%A7%A1%20%E2%98%80%EF%B8%8F.json) |
 
-Complete is for Lumiverse and SillyTavern; on Tavo, use Flame V5 with a regex pack below. SillyTavern asks once whether to allow a Complete file’s embedded regex; say yes.
-
-### Flame V5 companion regex packs
-
-These provide Sola’s visual formatting for standard Flame. Choose **Full** or **Lite** and the version for your app. Complete already has a pack attached; Kindling includes its own scripts.
-
-| Pack | Download |
-|---|---|
-| Full | [Lumi](./regex/Sola%20V5%20Full%20-%20Regex%20Pack%20-%20Lumi%20%28Manual%20Folders%29.json) · [ST](./regex/Sola%20V5%20Full%20-%20Regex%20Pack%20-%20ST.json) · [Tavo](./regex/Sola%20V5%20Full%20-%20Regex%20Pack%20-%20Tavo.zip) |
-| Lite | [Lumi](./regex/Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20Lumi%20%28Manual%20Folders%29.json) · [ST](./regex/Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20ST.json) · [Tavo](./regex/Sola%20V5%20Lite%20-%20Regex%20Pack%20-%20Tavo.zip) |
-
-The separate Lumi packs use manual folders. The Tavo packs are ZIP files. Use one pack at a time, remove an older Sola pack before importing V5, and avoid importing a second copy of scripts already attached to your preset.
-
-Looking for Flame V4, Kindling V2, the V4 Rolecall variant, or other earlier files? Browse the [presets](./presets/), [regex packs](./regex/), and [website downloads](https://Pyrxpia.github.io/sola-hub/#downloads).
+The preset includes Kindling’s own regex rules. If Tavo doesn’t apply the embedded rules on your version, import the [Kindling V3.1 Tavo regex ZIP](./regex/Sola%20Kindling%20V3.1%20-%20Regex%20Pack%20-%20Tavo.zip) once instead. Don’t run both copies.
 
 ## Getting started
 
-1. Pick **Flame V5** or **Kindling V3**, then download the file for your app.
-2. Import the preset in your app’s preset settings and select it for your chat. In SillyTavern, use **AI Response Configuration → Import**.
-3. If you chose standard Flame and want the companion formatting, import the matching Full or Lite regex pack. In SillyTavern, use **Extensions → Regex Extension → Import**.
-4. In Flame, choose a mind and set the options you want: in Lumiverse with the preset’s switches and picks (each has a short description), in SillyTavern and Tavo by turning prompts on or off. Turn trackers and optional modules on as your story needs them.
-5. In Kindling, meet Golden and choose any optional prompts you want to use.
+1. Choose [Flame V5.1](#flame-v51) or [Kindling V3.1](#kindling-v31) for your app.
+2. Import the preset and select it for your chat. In SillyTavern, use **AI Response Configuration → Import**.
+3. For standalone Flame, import one matching [V5.1 regex pack](#v51-regex-packs) for the cards and formatting. In SillyTavern, use **Extensions → Regex Extension → Import**.
+4. In Flame, pick a mind and set your options. Lumiverse uses the preset’s switches and picks; SillyTavern and Tavo use toggled prompts. Keep one mind active. Kindling is already set up for Golden.
 
-Sola’s default **Agency-Lite** approach leaves your character’s major decisions to you while she handles the world, NPCs, and the immediate outcomes of your actions. Flame also offers other agency options if you want a different balance. A few Flame modules need Lumiverse itself (Council Bridge, Memory, Now Playing, Pocket, and Crossroads), so the SillyTavern and Tavo files leave them out.
+Sola’s default **Agency-Lite** leaves your character’s major decisions to you while she handles the world, NPCs, and the immediate outcomes of your actions. Flame offers other agency options too. Council Bridge, Memory, Now Playing, Pocket, and Crossroads require Lumiverse.
+
+## What's new in V5.1
+
+- **Narration Style Guard** is off by default under **Prose**. Turn it on to keep the card and opener’s story, mood, and character voices while letting Sola or your chosen prose style guide the narration.
+- **Easel: Open World** is off by default. It lets the world keep moving when you pass on a hook. In SillyTavern and Tavo, enable the prompt above Director Notes and leave Director Notes on.
+- **Character Matrix** now calls the field **Presence**. Older **Orbit** cards still format with the V5.1 packs.
+- **Monitor:** the main trace loops while the Monitor is open on desktop Lumiverse if reduced motion is off. The collapsed trace stays finite; SillyTavern and Tavo do not get the new loop.
+- **Tavo formatting** is restored for Bond, Heart, Cast, Wardrobe, Inventory, and the Easel. Roman-numeral headings and short subject lines inside cards stay plain.
+
+Using **Zero Trackers** and want prose only? Turn off **Sola’s Monitor** separately in this build.
+
+## What's new in Kindling V3.1
+
+- Turns end on an action, detail, or silence that leaves the next move to you. Close POV can name a feeling when the moment earns it.
+- The Easel lets separate threads stay separate. A story seed doesn’t have to pay off.
+- **Narration Style Guard** is off by default, just above **Char Description**. Turn it on to carry forward the card and opener without copying their narration style.
+- Tavo’s Easel branch formatting uses a bounded scan. If it can’t find the end of the card within that window, the branch lines stay plain.
+
+## Browse the repository
+
+- **Current files:** [presets](./presets/) · [regex packs](./regex/) · [Marinara packs](./regex/marinara/) · [Lumiverse themes](#lumiverse-themes)
+- **Older versions:** the [preset directory](./presets/) and [regex directory](./regex/) keep the earlier versioned files and their existing links.
+- **Test builds:** [beta files](./beta/) · [SillyTavern regex debugging](./ST%20Regex%20Debugging/) · [Tavo debugging](./tavo%20debug/). These are not the files listed under Downloads.
+- **Previous changes:** [Flame V4 to V5](#whats-new-v4-to-v5) · [Kindling V2 to V3](#whats-new-in-kindling-v2-to-v3)
 
 ## What's new: V4 to V5
 
